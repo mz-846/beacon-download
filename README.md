@@ -10,6 +10,8 @@
   <a href="https://mz-846.github.io/beacon-download/">Website</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/mz-846/beacon-download/releases">All versions</a>
+  &nbsp;·&nbsp;
+  <a href="docs/Beacon-success-rate.pdf"><strong>Success rate (PDF)</strong></a>
 </p>
 
 Upload your technical documentation. Beacon reviews it against the Great Britain rules, walks you through what to fix first in plain English, and marks up every page with suggested changes. Each one is tied to the rule behind it, and you decide what to keep.
